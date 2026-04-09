@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">My First Application</string>
+    <string name="hint_enter_city">Enter city</string>
+    <string name="button_get_weather">Get Weather</string>
+    <string name="format_temperature">%.1f°C</string>
+    <string name="forecast_header">5-Day Forecast</string>
+    <string name="format_forecast_temps">%.0f° / %.0f° (%.0f°)</string>
+</resources>
